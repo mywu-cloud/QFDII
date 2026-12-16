@@ -1,6 +1,6 @@
 {
   "date": "20261215",
-  "fetched_at": "2026-12-15T16:56:54",
+  "fetched_at": "2026-12-16T12:46:21",
   "stocks": {
     "00712": {
       "name": "復華富時不動產",
@@ -35,17 +35,6 @@
       "dealer_net": 4381,
       "total_net": 7321
     },
-    "3189": {
-      "name": "景碩",
-      "foreign_buy": 16987,
-      "foreign_sell": 8480,
-      "foreign_net": 8507,
-      "trust_buy": 1,
-      "trust_sell": 2101,
-      "trust_net": -2101,
-      "dealer_net": 46,
-      "total_net": 6453
-    },
     "2887": {
       "name": "台新新光金",
       "foreign_buy": 29911,
@@ -57,27 +46,49 @@
       "dealer_net": 7442,
       "total_net": 6161
     },
-    "1303": {
-      "name": "南亞",
-      "foreign_buy": 36759,
-      "foreign_sell": 26408,
-      "foreign_net": 10350,
-      "trust_buy": 80,
-      "trust_sell": 7832,
-      "trust_net": -7753,
-      "dealer_net": 2029,
-      "total_net": 4627
-    },
     "2344": {
       "name": "華邦電",
-      "foreign_buy": 17987,
-      "foreign_sell": 17839,
+      "foreign_buy": 18637,
+      "foreign_sell": 18489,
       "foreign_net": 148,
       "trust_buy": 26,
       "trust_sell": 28,
       "trust_net": -2,
       "dealer_net": 4432,
       "total_net": 4578
+    },
+    "1303": {
+      "name": "南亞",
+      "foreign_buy": 37609,
+      "foreign_sell": 27258,
+      "foreign_net": 10350,
+      "trust_buy": 80,
+      "trust_sell": 7904,
+      "trust_net": -7825,
+      "dealer_net": 2029,
+      "total_net": 4555
+    },
+    "3189": {
+      "name": "景碩",
+      "foreign_buy": 16987,
+      "foreign_sell": 8480,
+      "foreign_net": 8507,
+      "trust_buy": 1,
+      "trust_sell": 4175,
+      "trust_net": -4175,
+      "dealer_net": 46,
+      "total_net": 4379
+    },
+    "6285": {
+      "name": "啟碁",
+      "foreign_buy": 8333,
+      "foreign_sell": 8928,
+      "foreign_net": -595,
+      "trust_buy": 3327,
+      "trust_sell": 3,
+      "trust_net": 3324,
+      "dealer_net": 470,
+      "total_net": 3199
     },
     "3481": {
       "name": "群創",
@@ -101,17 +112,6 @@
       "dealer_net": 3766,
       "total_net": 2464
     },
-    "2327": {
-      "name": "國巨*",
-      "foreign_buy": 13747,
-      "foreign_sell": 12169,
-      "foreign_net": 1577,
-      "trust_buy": 524,
-      "trust_sell": 18,
-      "trust_net": 506,
-      "dealer_net": 57,
-      "total_net": 2141
-    },
     "4958": {
       "name": "臻鼎-KY",
       "foreign_buy": 14923,
@@ -134,27 +134,27 @@
       "dealer_net": 1924,
       "total_net": 1905
     },
-    "6285": {
-      "name": "啟碁",
-      "foreign_buy": 8333,
-      "foreign_sell": 8928,
-      "foreign_net": -595,
-      "trust_buy": 1967,
-      "trust_sell": 3,
-      "trust_net": 1964,
-      "dealer_net": 470,
-      "total_net": 1839
+    "2327": {
+      "name": "國巨*",
+      "foreign_buy": 14247,
+      "foreign_sell": 12669,
+      "foreign_net": 1577,
+      "trust_buy": 524,
+      "trust_sell": 314,
+      "trust_net": 210,
+      "dealer_net": 57,
+      "total_net": 1845
     },
     "8046": {
       "name": "南電",
       "foreign_buy": 12770,
       "foreign_sell": 8388,
       "foreign_net": 4382,
-      "trust_buy": 1,
+      "trust_buy": 10,
       "trust_sell": 2595,
-      "trust_net": -2594,
+      "trust_net": -2585,
       "dealer_net": -37,
-      "total_net": 1751
+      "total_net": 1760
     },
     "2408": {
       "name": "南亞科",
@@ -464,17 +464,6 @@
       "dealer_net": 21,
       "total_net": 615
     },
-    "3037": {
-      "name": "欣興",
-      "foreign_buy": 12644,
-      "foreign_sell": 10690,
-      "foreign_net": 1954,
-      "trust_buy": 105,
-      "trust_sell": 1392,
-      "trust_net": -1287,
-      "dealer_net": -62,
-      "total_net": 605
-    },
     "8021": {
       "name": "尖點",
       "foreign_buy": 1976,
@@ -496,6 +485,17 @@
       "trust_net": 1254,
       "dealer_net": 34,
       "total_net": 596
+    },
+    "3037": {
+      "name": "欣興",
+      "foreign_buy": 12644,
+      "foreign_sell": 10690,
+      "foreign_net": 1954,
+      "trust_buy": 105,
+      "trust_sell": 1420,
+      "trust_net": -1315,
+      "dealer_net": -62,
+      "total_net": 577
     },
     "00946": {
       "name": "群益科技高息成長",
@@ -992,6 +992,17 @@
       "dealer_net": 209,
       "total_net": 252
     },
+    "3443": {
+      "name": "創意",
+      "foreign_buy": 1296,
+      "foreign_sell": 1101,
+      "foreign_net": 194,
+      "trust_buy": 94,
+      "trust_sell": 14,
+      "trust_net": 79,
+      "dealer_net": -23,
+      "total_net": 252
+    },
     "00830": {
       "name": "國泰費城半導體",
       "foreign_buy": 1993,
@@ -1090,6 +1101,17 @@
       "trust_net": 0,
       "dealer_net": -3,
       "total_net": 212
+    },
+    "6446": {
+      "name": "藥華藥",
+      "foreign_buy": 876,
+      "foreign_sell": 733,
+      "foreign_net": 143,
+      "trust_buy": 50,
+      "trust_sell": 5,
+      "trust_net": 45,
+      "dealer_net": 20,
+      "total_net": 208
     },
     "3376": {
       "name": "新日興",
@@ -1300,17 +1322,6 @@
       "dealer_net": 53,
       "total_net": 179
     },
-    "7769": {
-      "name": "鴻勁",
-      "foreign_buy": 984,
-      "foreign_sell": 701,
-      "foreign_net": 282,
-      "trust_buy": 50,
-      "trust_sell": 157,
-      "trust_net": -108,
-      "dealer_net": 2,
-      "total_net": 177
-    },
     "3532": {
       "name": "台勝科",
       "foreign_buy": 1592,
@@ -1320,17 +1331,6 @@
       "trust_sell": 0,
       "trust_net": 300,
       "dealer_net": -83,
-      "total_net": 175
-    },
-    "3443": {
-      "name": "創意",
-      "foreign_buy": 1268,
-      "foreign_sell": 1073,
-      "foreign_net": 194,
-      "trust_buy": 17,
-      "trust_sell": 14,
-      "trust_net": 2,
-      "dealer_net": -23,
       "total_net": 175
     },
     "6282": {
@@ -1399,6 +1399,17 @@
       "dealer_net": 3,
       "total_net": 164
     },
+    "7769": {
+      "name": "鴻勁",
+      "foreign_buy": 984,
+      "foreign_sell": 701,
+      "foreign_net": 282,
+      "trust_buy": 50,
+      "trust_sell": 172,
+      "trust_net": -123,
+      "dealer_net": 2,
+      "total_net": 162
+    },
     "8261": {
       "name": "富鼎",
       "foreign_buy": 534,
@@ -1409,17 +1420,6 @@
       "trust_net": 0,
       "dealer_net": -2,
       "total_net": 162
-    },
-    "6446": {
-      "name": "藥華藥",
-      "foreign_buy": 876,
-      "foreign_sell": 733,
-      "foreign_net": 143,
-      "trust_buy": 0,
-      "trust_sell": 5,
-      "trust_net": -5,
-      "dealer_net": 20,
-      "total_net": 158
     },
     "1529": {
       "name": "樂事綠能",
@@ -1475,17 +1475,6 @@
       "trust_net": 0,
       "dealer_net": 0,
       "total_net": 147
-    },
-    "2059": {
-      "name": "川湖",
-      "foreign_buy": 563,
-      "foreign_sell": 314,
-      "foreign_net": 248,
-      "trust_buy": 10,
-      "trust_sell": 125,
-      "trust_net": -116,
-      "dealer_net": 13,
-      "total_net": 146
     },
     "00643": {
       "name": "群益深証中小",
@@ -1673,6 +1662,17 @@
       "trust_net": 0,
       "dealer_net": -1,
       "total_net": 119
+    },
+    "3661": {
+      "name": "世芯-KY",
+      "foreign_buy": 1926,
+      "foreign_sell": 1906,
+      "foreign_net": 19,
+      "trust_buy": 237,
+      "trust_sell": 152,
+      "trust_net": 85,
+      "dealer_net": 13,
+      "total_net": 118
     },
     "2369": {
       "name": "菱生",
@@ -1949,6 +1949,17 @@
       "dealer_net": -2,
       "total_net": 93
     },
+    "2360": {
+      "name": "致茂",
+      "foreign_buy": 3385,
+      "foreign_sell": 2647,
+      "foreign_net": 737,
+      "trust_buy": 2,
+      "trust_sell": 708,
+      "trust_net": -706,
+      "dealer_net": 60,
+      "total_net": 92
+    },
     "6197": {
       "name": "佳必琪",
       "foreign_buy": 342,
@@ -1958,17 +1969,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 6,
-      "total_net": 91
-    },
-    "2360": {
-      "name": "致茂",
-      "foreign_buy": 2626,
-      "foreign_sell": 1888,
-      "foreign_net": 737,
-      "trust_buy": 1,
-      "trust_sell": 708,
-      "trust_net": -707,
-      "dealer_net": 60,
       "total_net": 91
     },
     "2033": {
@@ -2036,6 +2036,17 @@
       "trust_net": 0,
       "dealer_net": 18,
       "total_net": 85
+    },
+    "2059": {
+      "name": "川湖",
+      "foreign_buy": 563,
+      "foreign_sell": 314,
+      "foreign_net": 248,
+      "trust_buy": 10,
+      "trust_sell": 188,
+      "trust_net": -179,
+      "dealer_net": 13,
+      "total_net": 83
     },
     "3094": {
       "name": "聯傑",
@@ -2235,6 +2246,17 @@
       "dealer_net": 0,
       "total_net": 68
     },
+    "6472": {
+      "name": "保瑞",
+      "foreign_buy": 495,
+      "foreign_sell": 513,
+      "foreign_net": -18,
+      "trust_buy": 73,
+      "trust_sell": 0,
+      "trust_net": 73,
+      "dealer_net": 12,
+      "total_net": 68
+    },
     "4764": {
       "name": "雙鍵",
       "foreign_buy": 234,
@@ -2354,17 +2376,6 @@
       "trust_sell": 0,
       "trust_net": 200,
       "dealer_net": 6,
-      "total_net": 59
-    },
-    "3661": {
-      "name": "世芯-KY",
-      "foreign_buy": 1926,
-      "foreign_sell": 1906,
-      "foreign_net": 19,
-      "trust_buy": 178,
-      "trust_sell": 152,
-      "trust_net": 26,
-      "dealer_net": 13,
       "total_net": 59
     },
     "3535": {
@@ -2884,6 +2895,17 @@
       "dealer_net": 0,
       "total_net": 30
     },
+    "3653": {
+      "name": "健策",
+      "foreign_buy": 476,
+      "foreign_sell": 894,
+      "foreign_net": -418,
+      "trust_buy": 430,
+      "trust_sell": 0,
+      "trust_net": 430,
+      "dealer_net": 17,
+      "total_net": 29
+    },
     "3130": {
       "name": "一零四",
       "foreign_buy": 34,
@@ -2895,17 +2917,6 @@
       "dealer_net": 0,
       "total_net": 29
     },
-    "1217": {
-      "name": "愛之味",
-      "foreign_buy": 82,
-      "foreign_sell": 56,
-      "foreign_net": 26,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 3,
-      "total_net": 29
-    },
     "6591": {
       "name": "動力-KY",
       "foreign_buy": 53,
@@ -2915,6 +2926,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -2,
+      "total_net": 29
+    },
+    "1217": {
+      "name": "愛之味",
+      "foreign_buy": 82,
+      "foreign_sell": 56,
+      "foreign_net": 26,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 3,
       "total_net": 29
     },
     "1615": {
@@ -3161,8 +3183,8 @@
     },
     "3023": {
       "name": "信邦",
-      "foreign_buy": 440,
-      "foreign_sell": 438,
+      "foreign_buy": 537,
+      "foreign_sell": 535,
       "foreign_net": 1,
       "trust_buy": 10,
       "trust_sell": 27,
@@ -3291,17 +3313,6 @@
       "dealer_net": 25,
       "total_net": 19
     },
-    "3338": {
-      "name": "泰碩",
-      "foreign_buy": 141,
-      "foreign_sell": 122,
-      "foreign_net": 19,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 19
-    },
     "4195": {
       "name": "基米-創",
       "foreign_buy": 21,
@@ -3311,6 +3322,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -1,
+      "total_net": 19
+    },
+    "3338": {
+      "name": "泰碩",
+      "foreign_buy": 141,
+      "foreign_sell": 122,
+      "foreign_net": 19,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
       "total_net": 19
     },
     "2204": {
@@ -3379,21 +3401,21 @@
       "dealer_net": 17,
       "total_net": 17
     },
+    "9924": {
+      "name": "福興",
+      "foreign_buy": 28,
+      "foreign_sell": 8,
+      "foreign_net": 20,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -3,
+      "total_net": 17
+    },
     "2415": {
       "name": "錩新",
       "foreign_buy": 18,
       "foreign_sell": 2,
-      "foreign_net": 16,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": 17
-    },
-    "4148": {
-      "name": "全宇生技-KY",
-      "foreign_buy": 19,
-      "foreign_sell": 3,
       "foreign_net": 16,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -3412,6 +3434,17 @@
       "dealer_net": 0,
       "total_net": 17
     },
+    "4148": {
+      "name": "全宇生技-KY",
+      "foreign_buy": 19,
+      "foreign_sell": 3,
+      "foreign_net": 16,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": 17
+    },
     "6698": {
       "name": "旭暉應材",
       "foreign_buy": 20,
@@ -3421,17 +3454,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": 17
-    },
-    "9924": {
-      "name": "福興",
-      "foreign_buy": 28,
-      "foreign_sell": 8,
-      "foreign_net": 20,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -3,
       "total_net": 17
     },
     "2302": {
@@ -3643,17 +3665,6 @@
       "dealer_net": 0,
       "total_net": 12
     },
-    "2739": {
-      "name": "寒舍",
-      "foreign_buy": 25,
-      "foreign_sell": 13,
-      "foreign_net": 12,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 12
-    },
     "2434": {
       "name": "統懋",
       "foreign_buy": 22,
@@ -3663,6 +3674,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -1,
+      "total_net": 12
+    },
+    "2739": {
+      "name": "寒舍",
+      "foreign_buy": 25,
+      "foreign_sell": 13,
+      "foreign_net": 12,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
       "total_net": 12
     },
     "7821": {
@@ -3907,15 +3929,15 @@
       "dealer_net": -2,
       "total_net": 8
     },
-    "4736": {
-      "name": "泰博",
-      "foreign_buy": 25,
-      "foreign_sell": 25,
-      "foreign_net": 0,
-      "trust_buy": 10,
+    "4552": {
+      "name": "力達-KY",
+      "foreign_buy": 14,
+      "foreign_sell": 6,
+      "foreign_net": 8,
+      "trust_buy": 0,
       "trust_sell": 0,
-      "trust_net": 10,
-      "dealer_net": -2,
+      "trust_net": 0,
+      "dealer_net": 0,
       "total_net": 8
     },
     "4569": {
@@ -3929,15 +3951,15 @@
       "dealer_net": -1,
       "total_net": 8
     },
-    "4552": {
-      "name": "力達-KY",
-      "foreign_buy": 14,
-      "foreign_sell": 6,
-      "foreign_net": 8,
-      "trust_buy": 0,
+    "4736": {
+      "name": "泰博",
+      "foreign_buy": 25,
+      "foreign_sell": 25,
+      "foreign_net": 0,
+      "trust_buy": 10,
       "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
+      "trust_net": 10,
+      "dealer_net": -2,
       "total_net": 8
     },
     "1472": {
@@ -3984,6 +4006,17 @@
       "dealer_net": 4,
       "total_net": 7
     },
+    "1338": {
+      "name": "廣華-KY",
+      "foreign_buy": 6,
+      "foreign_sell": 5,
+      "foreign_net": 1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 6,
+      "total_net": 7
+    },
     "3607": {
       "name": "谷崧",
       "foreign_buy": 64,
@@ -3993,6 +4026,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 5,
+      "total_net": 7
+    },
+    "4930": {
+      "name": "燦星網",
+      "foreign_buy": 7,
+      "foreign_sell": 0,
+      "foreign_net": 7,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
       "total_net": 7
     },
     "3038": {
@@ -4006,17 +4050,6 @@
       "dealer_net": 0,
       "total_net": 7
     },
-    "3229": {
-      "name": "晟鈦",
-      "foreign_buy": 111,
-      "foreign_sell": 105,
-      "foreign_net": 6,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": 7
-    },
     "3257": {
       "name": "虹冠電",
       "foreign_buy": 53,
@@ -4028,32 +4061,21 @@
       "dealer_net": -1,
       "total_net": 7
     },
-    "1338": {
-      "name": "廣華-KY",
-      "foreign_buy": 6,
-      "foreign_sell": 5,
-      "foreign_net": 1,
+    "3229": {
+      "name": "晟鈦",
+      "foreign_buy": 111,
+      "foreign_sell": 105,
+      "foreign_net": 6,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 6,
+      "dealer_net": 1,
       "total_net": 7
     },
     "1256": {
       "name": "鮮活果汁-KY",
       "foreign_buy": 17,
       "foreign_sell": 10,
-      "foreign_net": 7,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 7
-    },
-    "4930": {
-      "name": "燦星網",
-      "foreign_buy": 7,
-      "foreign_sell": 0,
       "foreign_net": 7,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -4094,17 +4116,6 @@
       "dealer_net": -1,
       "total_net": 6
     },
-    "2115": {
-      "name": "六暉-KY",
-      "foreign_buy": 3,
-      "foreign_sell": 0,
-      "foreign_net": 3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 3,
-      "total_net": 6
-    },
     "2012": {
       "name": "春雨",
       "foreign_buy": 3,
@@ -4114,6 +4125,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 7,
+      "total_net": 6
+    },
+    "2115": {
+      "name": "六暉-KY",
+      "foreign_buy": 3,
+      "foreign_sell": 0,
+      "foreign_net": 3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 3,
       "total_net": 6
     },
     "2425": {
@@ -4127,15 +4149,15 @@
       "dealer_net": 1,
       "total_net": 6
     },
-    "6928": {
-      "name": "攸泰科技",
-      "foreign_buy": 38,
-      "foreign_sell": 32,
-      "foreign_net": 6,
+    "5538": {
+      "name": "東明-KY",
+      "foreign_buy": 24,
+      "foreign_sell": 19,
+      "foreign_net": 5,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 0,
+      "dealer_net": 1,
       "total_net": 6
     },
     "6581": {
@@ -4149,15 +4171,15 @@
       "dealer_net": 2,
       "total_net": 6
     },
-    "5538": {
-      "name": "東明-KY",
-      "foreign_buy": 24,
-      "foreign_sell": 19,
-      "foreign_net": 5,
+    "6928": {
+      "name": "攸泰科技",
+      "foreign_buy": 38,
+      "foreign_sell": 32,
+      "foreign_net": 6,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 1,
+      "dealer_net": 0,
       "total_net": 6
     },
     "2241": {
@@ -4270,28 +4292,6 @@
       "dealer_net": 6,
       "total_net": 4
     },
-    "6674": {
-      "name": "鋐寶科技",
-      "foreign_buy": 5,
-      "foreign_sell": 1,
-      "foreign_net": 4,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 4
-    },
-    "9943": {
-      "name": "好樂迪",
-      "foreign_buy": 18,
-      "foreign_sell": 16,
-      "foreign_net": 2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": 4
-    },
     "1733": {
       "name": "五鼎",
       "foreign_buy": 9,
@@ -4323,6 +4323,28 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 7,
+      "total_net": 4
+    },
+    "6674": {
+      "name": "鋐寶科技",
+      "foreign_buy": 5,
+      "foreign_sell": 1,
+      "foreign_net": 4,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 4
+    },
+    "9943": {
+      "name": "好樂迪",
+      "foreign_buy": 18,
+      "foreign_sell": 16,
+      "foreign_net": 2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 2,
       "total_net": 4
     },
     "2459": {
@@ -4358,10 +4380,32 @@
       "dealer_net": -10,
       "total_net": 3
     },
+    "4807": {
+      "name": "日成-KY",
+      "foreign_buy": 34,
+      "foreign_sell": 34,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 3,
+      "total_net": 3
+    },
     "2616": {
       "name": "山隆",
       "foreign_buy": 3,
       "foreign_sell": 0,
+      "foreign_net": 3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 3
+    },
+    "1340": {
+      "name": "勝悅-KY",
+      "foreign_buy": 13,
+      "foreign_sell": 10,
       "foreign_net": 3,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -4391,6 +4435,17 @@
       "dealer_net": 2,
       "total_net": 3
     },
+    "1530": {
+      "name": "亞崴",
+      "foreign_buy": 5,
+      "foreign_sell": 2,
+      "foreign_net": 3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 3
+    },
     "1713": {
       "name": "國化",
       "foreign_buy": 23,
@@ -4411,39 +4466,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": 3
-    },
-    "1340": {
-      "name": "勝悅-KY",
-      "foreign_buy": 13,
-      "foreign_sell": 10,
-      "foreign_net": 3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 3
-    },
-    "1530": {
-      "name": "亞崴",
-      "foreign_buy": 5,
-      "foreign_sell": 2,
-      "foreign_net": 3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 3
-    },
-    "4807": {
-      "name": "日成-KY",
-      "foreign_buy": 34,
-      "foreign_sell": 34,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 3,
       "total_net": 3
     },
     "7791": {
@@ -4556,10 +4578,10 @@
       "dealer_net": 0,
       "total_net": 2
     },
-    "6918": {
-      "name": "愛派司",
-      "foreign_buy": 5,
-      "foreign_sell": 3,
+    "4190": {
+      "name": "佐登-KY",
+      "foreign_buy": 2,
+      "foreign_sell": 0,
       "foreign_net": 2,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -4567,10 +4589,32 @@
       "dealer_net": 0,
       "total_net": 2
     },
-    "6952": {
-      "name": "大武山",
+    "4133": {
+      "name": "亞諾法",
+      "foreign_buy": 2,
+      "foreign_sell": 1,
+      "foreign_net": 1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": 2
+    },
+    "3679": {
+      "name": "新至陞",
       "foreign_buy": 2,
       "foreign_sell": 0,
+      "foreign_net": 2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 2
+    },
+    "3557": {
+      "name": "嘉威",
+      "foreign_buy": 4,
+      "foreign_sell": 2,
       "foreign_net": 2,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -4611,54 +4655,32 @@
       "dealer_net": 0,
       "total_net": 2
     },
-    "3679": {
-      "name": "新至陞",
-      "foreign_buy": 2,
-      "foreign_sell": 0,
-      "foreign_net": 2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 2
-    },
-    "4190": {
-      "name": "佐登-KY",
-      "foreign_buy": 2,
-      "foreign_sell": 0,
-      "foreign_net": 2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 2
-    },
-    "4133": {
-      "name": "亞諾法",
-      "foreign_buy": 2,
-      "foreign_sell": 1,
-      "foreign_net": 1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": 2
-    },
-    "3557": {
-      "name": "嘉威",
-      "foreign_buy": 4,
-      "foreign_sell": 2,
-      "foreign_net": 2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 2
-    },
     "1526": {
       "name": "日馳",
       "foreign_buy": 6,
       "foreign_sell": 4,
+      "foreign_net": 2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 2
+    },
+    "6918": {
+      "name": "愛派司",
+      "foreign_buy": 5,
+      "foreign_sell": 3,
+      "foreign_net": 2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 2
+    },
+    "6952": {
+      "name": "大武山",
+      "foreign_buy": 2,
+      "foreign_sell": 0,
       "foreign_net": 2,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -4710,81 +4732,59 @@
       "dealer_net": -5,
       "total_net": 1
     },
-    "7705": {
-      "name": "三商餐飲",
-      "foreign_buy": 3,
-      "foreign_sell": 1,
-      "foreign_net": 2,
+    "2450": {
+      "name": "神腦",
+      "foreign_buy": 6,
+      "foreign_sell": 7,
+      "foreign_net": -1,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": -1,
+      "dealer_net": 2,
       "total_net": 1
     },
-    "6863": {
-      "name": "永道-KY",
-      "foreign_buy": 39,
-      "foreign_sell": 42,
-      "foreign_net": -3,
+    "2432": {
+      "name": "倚天酷碁-創",
+      "foreign_buy": 0,
+      "foreign_sell": 5,
+      "foreign_net": -5,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 4,
+      "dealer_net": 6,
       "total_net": 1
     },
-    "5531": {
-      "name": "鄉林",
-      "foreign_buy": 94,
-      "foreign_sell": 116,
-      "foreign_net": -22,
+    "1441": {
+      "name": "大東",
+      "foreign_buy": 0,
+      "foreign_sell": 0,
+      "foreign_net": 0,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 23,
-      "total_net": 1
-    },
-    "6117": {
-      "name": "迎廣",
-      "foreign_buy": 61,
-      "foreign_sell": 52,
-      "foreign_net": 9,
-      "trust_buy": 0,
-      "trust_sell": 9,
-      "trust_net": -9,
       "dealer_net": 1,
       "total_net": 1
     },
-    "6283": {
-      "name": "淳安",
-      "foreign_buy": 9,
-      "foreign_sell": 11,
-      "foreign_net": -2,
+    "1468": {
+      "name": "昶和",
+      "foreign_buy": 1,
+      "foreign_sell": 1,
+      "foreign_net": 0,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 3,
+      "dealer_net": 1,
       "total_net": 1
     },
-    "3494": {
-      "name": "誠研",
-      "foreign_buy": 2,
-      "foreign_sell": 1,
+    "1817": {
+      "name": "凱撒衛",
+      "foreign_buy": 1,
+      "foreign_sell": 0,
       "foreign_net": 1,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": 1
-    },
-    "3321": {
-      "name": "同泰",
-      "foreign_buy": 8,
-      "foreign_sell": 5,
-      "foreign_net": 3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -2,
       "total_net": 1
     },
     "2008": {
@@ -4809,10 +4809,32 @@
       "dealer_net": -1,
       "total_net": 1
     },
-    "1817": {
-      "name": "凱撒衛",
-      "foreign_buy": 1,
-      "foreign_sell": 0,
+    "6283": {
+      "name": "淳安",
+      "foreign_buy": 9,
+      "foreign_sell": 11,
+      "foreign_net": -2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 3,
+      "total_net": 1
+    },
+    "6117": {
+      "name": "迎廣",
+      "foreign_buy": 61,
+      "foreign_sell": 52,
+      "foreign_net": 9,
+      "trust_buy": 0,
+      "trust_sell": 9,
+      "trust_net": -9,
+      "dealer_net": 1,
+      "total_net": 1
+    },
+    "3494": {
+      "name": "誠研",
+      "foreign_buy": 2,
+      "foreign_sell": 1,
       "foreign_net": 1,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -4820,48 +4842,48 @@
       "dealer_net": 0,
       "total_net": 1
     },
-    "2450": {
-      "name": "神腦",
-      "foreign_buy": 6,
-      "foreign_sell": 7,
-      "foreign_net": -1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": 1
-    },
-    "2432": {
-      "name": "倚天酷碁-創",
-      "foreign_buy": 0,
+    "3321": {
+      "name": "同泰",
+      "foreign_buy": 8,
       "foreign_sell": 5,
-      "foreign_net": -5,
+      "foreign_net": 3,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 6,
+      "dealer_net": -2,
       "total_net": 1
     },
-    "1468": {
-      "name": "昶和",
-      "foreign_buy": 1,
+    "5531": {
+      "name": "鄉林",
+      "foreign_buy": 94,
+      "foreign_sell": 116,
+      "foreign_net": -22,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 23,
+      "total_net": 1
+    },
+    "7705": {
+      "name": "三商餐飲",
+      "foreign_buy": 3,
       "foreign_sell": 1,
-      "foreign_net": 0,
+      "foreign_net": 2,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 1,
+      "dealer_net": -1,
       "total_net": 1
     },
-    "1441": {
-      "name": "大東",
-      "foreign_buy": 0,
-      "foreign_sell": 0,
-      "foreign_net": 0,
+    "6863": {
+      "name": "永道-KY",
+      "foreign_buy": 39,
+      "foreign_sell": 42,
+      "foreign_net": -3,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 1,
+      "dealer_net": 4,
       "total_net": 1
     },
     "8466": {
@@ -4919,6 +4941,39 @@
       "dealer_net": -20,
       "total_net": 0
     },
+    "8442": {
+      "name": "威宏-KY",
+      "foreign_buy": 5,
+      "foreign_sell": 6,
+      "foreign_net": -1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": 0
+    },
+    "8463": {
+      "name": "潤泰材",
+      "foreign_buy": 2,
+      "foreign_sell": 2,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 0
+    },
+    "1233": {
+      "name": "天仁",
+      "foreign_buy": 3,
+      "foreign_sell": 4,
+      "foreign_net": -1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": 0
+    },
     "2904": {
       "name": "匯僑",
       "foreign_buy": 0,
@@ -4928,6 +4983,72 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 1,
+      "total_net": 0
+    },
+    "4572": {
+      "name": "駐龍",
+      "foreign_buy": 2,
+      "foreign_sell": 2,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 0
+    },
+    "4557": {
+      "name": "永新-KY",
+      "foreign_buy": 2,
+      "foreign_sell": 0,
+      "foreign_net": 2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -2,
+      "total_net": 0
+    },
+    "6552": {
+      "name": "易華電",
+      "foreign_buy": 2,
+      "foreign_sell": 2,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 0
+    },
+    "2237": {
+      "name": "華德動能-創",
+      "foreign_buy": 5,
+      "foreign_sell": 4,
+      "foreign_net": 1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": 0
+    },
+    "1410": {
+      "name": "南染",
+      "foreign_buy": 2,
+      "foreign_sell": 2,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 0
+    },
+    "1323": {
+      "name": "永裕",
+      "foreign_buy": 8,
+      "foreign_sell": 8,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
       "total_net": 0
     },
     "2430": {
@@ -4952,109 +5073,10 @@
       "dealer_net": -7,
       "total_net": 0
     },
-    "2237": {
-      "name": "華德動能-創",
-      "foreign_buy": 5,
-      "foreign_sell": 4,
-      "foreign_net": 1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": 0
-    },
-    "1233": {
-      "name": "天仁",
-      "foreign_buy": 3,
-      "foreign_sell": 4,
-      "foreign_net": -1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": 0
-    },
-    "1323": {
-      "name": "永裕",
-      "foreign_buy": 8,
-      "foreign_sell": 8,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 0
-    },
-    "1410": {
-      "name": "南染",
-      "foreign_buy": 2,
-      "foreign_sell": 2,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 0
-    },
-    "8463": {
-      "name": "潤泰材",
-      "foreign_buy": 2,
-      "foreign_sell": 2,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 0
-    },
-    "8442": {
-      "name": "威宏-KY",
-      "foreign_buy": 5,
-      "foreign_sell": 6,
-      "foreign_net": -1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": 0
-    },
     "6916": {
       "name": "華凌",
       "foreign_buy": 1,
       "foreign_sell": 1,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 0
-    },
-    "6552": {
-      "name": "易華電",
-      "foreign_buy": 2,
-      "foreign_sell": 2,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 0
-    },
-    "4557": {
-      "name": "永新-KY",
-      "foreign_buy": 2,
-      "foreign_sell": 0,
-      "foreign_net": 2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": 0
-    },
-    "4572": {
-      "name": "駐龍",
-      "foreign_buy": 2,
-      "foreign_sell": 2,
       "foreign_net": 0,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5117,8 +5139,74 @@
       "dealer_net": 5,
       "total_net": -1
     },
-    "2496": {
-      "name": "卓越",
+    "00736": {
+      "name": "國泰新興市場",
+      "foreign_buy": 0,
+      "foreign_sell": 0,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": -1
+    },
+    "8481": {
+      "name": "政伸",
+      "foreign_buy": 4,
+      "foreign_sell": 5,
+      "foreign_net": -1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -1
+    },
+    "00660": {
+      "name": "元大歐洲50",
+      "foreign_buy": 0,
+      "foreign_sell": 0,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": -1
+    },
+    "9955": {
+      "name": "佳龍",
+      "foreign_buy": 33,
+      "foreign_sell": 32,
+      "foreign_net": 1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -2,
+      "total_net": -1
+    },
+    "9931": {
+      "name": "欣高",
+      "foreign_buy": 1,
+      "foreign_sell": 2,
+      "foreign_net": -1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -1
+    },
+    "9928": {
+      "name": "中視",
+      "foreign_buy": 0,
+      "foreign_sell": 0,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": -1
+    },
+    "9912": {
+      "name": "偉聯",
       "foreign_buy": 0,
       "foreign_sell": 1,
       "foreign_net": -1,
@@ -5126,6 +5214,28 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
+      "total_net": -1
+    },
+    "1315": {
+      "name": "達新",
+      "foreign_buy": 1,
+      "foreign_sell": 2,
+      "foreign_net": -1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -1
+    },
+    "1225": {
+      "name": "福懋油",
+      "foreign_buy": 7,
+      "foreign_sell": 5,
+      "foreign_net": 2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -3,
       "total_net": -1
     },
     "2712": {
@@ -5139,21 +5249,10 @@
       "dealer_net": 0,
       "total_net": -1
     },
-    "2929": {
-      "name": "淘帝-KY",
-      "foreign_buy": 16,
-      "foreign_sell": 6,
-      "foreign_net": 10,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -11,
-      "total_net": -1
-    },
-    "2910": {
-      "name": "統領",
-      "foreign_buy": 2,
-      "foreign_sell": 3,
+    "2496": {
+      "name": "卓越",
+      "foreign_buy": 0,
+      "foreign_sell": 1,
       "foreign_net": -1,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5161,21 +5260,10 @@
       "dealer_net": 0,
       "total_net": -1
     },
-    "3021": {
-      "name": "鴻名",
-      "foreign_buy": 17,
-      "foreign_sell": 17,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -1
-    },
-    "3669": {
-      "name": "圓展",
-      "foreign_buy": 4,
-      "foreign_sell": 5,
+    "2438": {
+      "name": "翔耀",
+      "foreign_buy": 1,
+      "foreign_sell": 2,
       "foreign_net": -1,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5205,17 +5293,6 @@
       "dealer_net": 1,
       "total_net": -1
     },
-    "2227": {
-      "name": "裕日車",
-      "foreign_buy": 0,
-      "foreign_sell": 1,
-      "foreign_net": -1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -1
-    },
     "2024": {
       "name": "志聯",
       "foreign_buy": 4,
@@ -5227,41 +5304,8 @@
       "dealer_net": 0,
       "total_net": -1
     },
-    "2438": {
-      "name": "翔耀",
-      "foreign_buy": 1,
-      "foreign_sell": 2,
-      "foreign_net": -1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -1
-    },
-    "1438": {
-      "name": "三地開發",
-      "foreign_buy": 1,
-      "foreign_sell": 2,
-      "foreign_net": -1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -1
-    },
-    "1445": {
-      "name": "大宇",
-      "foreign_buy": 2,
-      "foreign_sell": 0,
-      "foreign_net": 2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -3,
-      "total_net": -1
-    },
-    "1470": {
-      "name": "大統新創",
+    "2227": {
+      "name": "裕日車",
       "foreign_buy": 0,
       "foreign_sell": 1,
       "foreign_net": -1,
@@ -5304,8 +5348,8 @@
       "dealer_net": 0,
       "total_net": -1
     },
-    "1315": {
-      "name": "達新",
+    "1438": {
+      "name": "三地開發",
       "foreign_buy": 1,
       "foreign_sell": 2,
       "foreign_net": -1,
@@ -5315,63 +5359,8 @@
       "dealer_net": 0,
       "total_net": -1
     },
-    "1225": {
-      "name": "福懋油",
-      "foreign_buy": 7,
-      "foreign_sell": 5,
-      "foreign_net": 2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -3,
-      "total_net": -1
-    },
-    "8481": {
-      "name": "政伸",
-      "foreign_buy": 4,
-      "foreign_sell": 5,
-      "foreign_net": -1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -1
-    },
-    "9931": {
-      "name": "欣高",
-      "foreign_buy": 1,
-      "foreign_sell": 2,
-      "foreign_net": -1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -1
-    },
-    "9955": {
-      "name": "佳龍",
-      "foreign_buy": 33,
-      "foreign_sell": 32,
-      "foreign_net": 1,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": -1
-    },
-    "9928": {
-      "name": "中視",
-      "foreign_buy": 0,
-      "foreign_sell": 0,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -1
-    },
-    "9912": {
-      "name": "偉聯",
+    "1470": {
+      "name": "大統新創",
       "foreign_buy": 0,
       "foreign_sell": 1,
       "foreign_net": -1,
@@ -5381,8 +5370,30 @@
       "dealer_net": 0,
       "total_net": -1
     },
-    "6771": {
-      "name": "平和環保-創",
+    "1445": {
+      "name": "大宇",
+      "foreign_buy": 2,
+      "foreign_sell": 0,
+      "foreign_net": 2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -3,
+      "total_net": -1
+    },
+    "3021": {
+      "name": "鴻名",
+      "foreign_buy": 17,
+      "foreign_sell": 17,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": -1
+    },
+    "2910": {
+      "name": "統領",
       "foreign_buy": 2,
       "foreign_sell": 3,
       "foreign_net": -1,
@@ -5392,10 +5403,21 @@
       "dealer_net": 0,
       "total_net": -1
     },
-    "6776": {
-      "name": "展碁國際",
-      "foreign_buy": 10,
-      "foreign_sell": 11,
+    "2929": {
+      "name": "淘帝-KY",
+      "foreign_buy": 16,
+      "foreign_sell": 6,
+      "foreign_net": 10,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -11,
+      "total_net": -1
+    },
+    "3669": {
+      "name": "圓展",
+      "foreign_buy": 4,
+      "foreign_sell": 5,
       "foreign_net": -1,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5425,6 +5447,28 @@
       "dealer_net": -1,
       "total_net": -1
     },
+    "6771": {
+      "name": "平和環保-創",
+      "foreign_buy": 2,
+      "foreign_sell": 3,
+      "foreign_net": -1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -1
+    },
+    "6776": {
+      "name": "展碁國際",
+      "foreign_buy": 10,
+      "foreign_sell": 11,
+      "foreign_net": -1,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -1
+    },
     "6921": {
       "name": "嘉雨思-創",
       "foreign_buy": 0,
@@ -5434,28 +5478,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": -1
-    },
-    "00660": {
-      "name": "元大歐洲50",
-      "foreign_buy": 0,
-      "foreign_sell": 0,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -1
-    },
-    "00736": {
-      "name": "國泰新興市場",
-      "foreign_buy": 0,
-      "foreign_sell": 0,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
       "total_net": -1
     },
     "1537": {
@@ -5590,54 +5612,10 @@
       "dealer_net": 0,
       "total_net": -2
     },
-    "6431": {
-      "name": "光麗-KY",
-      "foreign_buy": 0,
-      "foreign_sell": 0,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": -2
-    },
-    "8488": {
-      "name": "吉源-KY",
-      "foreign_buy": 0,
-      "foreign_sell": 2,
-      "foreign_net": -2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -2
-    },
-    "8467": {
-      "name": "波力-KY",
-      "foreign_buy": 0,
-      "foreign_sell": 2,
-      "foreign_net": -2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -2
-    },
     "7760": {
       "name": "享溫馨",
       "foreign_buy": 4,
       "foreign_sell": 6,
-      "foreign_net": -2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -2
-    },
-    "9935": {
-      "name": "慶豐富",
-      "foreign_buy": 63,
-      "foreign_sell": 65,
       "foreign_net": -2,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5656,26 +5634,37 @@
       "dealer_net": 0,
       "total_net": -2
     },
-    "1236": {
-      "name": "宏亞",
-      "foreign_buy": 2,
-      "foreign_sell": 6,
+    "6431": {
+      "name": "光麗-KY",
+      "foreign_buy": 0,
+      "foreign_sell": 0,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -2,
+      "total_net": -2
+    },
+    "2945": {
+      "name": "三商家購",
+      "foreign_buy": 3,
+      "foreign_sell": 0,
+      "foreign_net": 3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -5,
+      "total_net": -2
+    },
+    "3419": {
+      "name": "譁裕",
+      "foreign_buy": 4,
+      "foreign_sell": 8,
       "foreign_net": -4,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 2,
-      "total_net": -2
-    },
-    "1465": {
-      "name": "偉全",
-      "foreign_buy": 3,
-      "foreign_sell": 5,
-      "foreign_net": -2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
       "total_net": -2
     },
     "1443": {
@@ -5687,6 +5676,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -2,
+      "total_net": -2
+    },
+    "1465": {
+      "name": "偉全",
+      "foreign_buy": 3,
+      "foreign_sell": 5,
+      "foreign_net": -2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
       "total_net": -2
     },
     "1339": {
@@ -5722,17 +5722,6 @@
       "dealer_net": 0,
       "total_net": -2
     },
-    "3419": {
-      "name": "譁裕",
-      "foreign_buy": 4,
-      "foreign_sell": 8,
-      "foreign_net": -4,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": -2
-    },
     "2762": {
       "name": "世界健身-KY",
       "foreign_buy": 14,
@@ -5744,15 +5733,48 @@
       "dealer_net": 0,
       "total_net": -2
     },
-    "2945": {
-      "name": "三商家購",
-      "foreign_buy": 3,
-      "foreign_sell": 0,
-      "foreign_net": 3,
+    "8488": {
+      "name": "吉源-KY",
+      "foreign_buy": 0,
+      "foreign_sell": 2,
+      "foreign_net": -2,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": -5,
+      "dealer_net": 0,
+      "total_net": -2
+    },
+    "8467": {
+      "name": "波力-KY",
+      "foreign_buy": 0,
+      "foreign_sell": 2,
+      "foreign_net": -2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -2
+    },
+    "1236": {
+      "name": "宏亞",
+      "foreign_buy": 2,
+      "foreign_sell": 6,
+      "foreign_net": -4,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 2,
+      "total_net": -2
+    },
+    "9935": {
+      "name": "慶豐富",
+      "foreign_buy": 63,
+      "foreign_sell": 65,
+      "foreign_net": -2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
       "total_net": -2
     },
     "4912": {
@@ -5788,72 +5810,6 @@
       "dealer_net": -11,
       "total_net": -3
     },
-    "6722": {
-      "name": "輝創",
-      "foreign_buy": 1,
-      "foreign_sell": 4,
-      "foreign_net": -3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -3
-    },
-    "6887": {
-      "name": "寶綠特-KY",
-      "foreign_buy": 0,
-      "foreign_sell": 3,
-      "foreign_net": -3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -3
-    },
-    "7803": {
-      "name": "雲象科技-創",
-      "foreign_buy": 0,
-      "foreign_sell": 2,
-      "foreign_net": -2,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -3
-    },
-    "8940": {
-      "name": "新天地",
-      "foreign_buy": 0,
-      "foreign_sell": 3,
-      "foreign_net": -3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -3
-    },
-    "8367": {
-      "name": "建新國際",
-      "foreign_buy": 0,
-      "foreign_sell": 3,
-      "foreign_net": -3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -3
-    },
-    "5215": {
-      "name": "科嘉-KY",
-      "foreign_buy": 0,
-      "foreign_sell": 7,
-      "foreign_net": -7,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 4,
-      "total_net": -3
-    },
     "6230": {
       "name": "尼得科超眾",
       "foreign_buy": 0,
@@ -5876,10 +5832,65 @@
       "dealer_net": 0,
       "total_net": -3
     },
-    "1413": {
-      "name": "宏洲",
+    "5215": {
+      "name": "科嘉-KY",
       "foreign_buy": 0,
-      "foreign_sell": 3,
+      "foreign_sell": 7,
+      "foreign_net": -7,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 4,
+      "total_net": -3
+    },
+    "3447": {
+      "name": "展達",
+      "foreign_buy": 2,
+      "foreign_sell": 5,
+      "foreign_net": -3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -3
+    },
+    "3530": {
+      "name": "晶相光",
+      "foreign_buy": 10,
+      "foreign_sell": 14,
+      "foreign_net": -4,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": -3
+    },
+    "3018": {
+      "name": "隆銘綠能",
+      "foreign_buy": 1,
+      "foreign_sell": 4,
+      "foreign_net": -3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -3
+    },
+    "2748": {
+      "name": "雲品",
+      "foreign_buy": 2,
+      "foreign_sell": 5,
+      "foreign_net": -3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -3
+    },
+    "2022": {
+      "name": "聚亨",
+      "foreign_buy": 2,
+      "foreign_sell": 5,
       "foreign_net": -3,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5891,6 +5902,17 @@
       "name": "嘉裕",
       "foreign_buy": 5,
       "foreign_sell": 8,
+      "foreign_net": -3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -3
+    },
+    "1413": {
+      "name": "宏洲",
+      "foreign_buy": 0,
+      "foreign_sell": 3,
       "foreign_net": -3,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5920,8 +5942,30 @@
       "dealer_net": 0,
       "total_net": -3
     },
-    "3018": {
-      "name": "隆銘綠能",
+    "1614": {
+      "name": "三洋電",
+      "foreign_buy": 4,
+      "foreign_sell": 7,
+      "foreign_net": -3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -3
+    },
+    "7803": {
+      "name": "雲象科技-創",
+      "foreign_buy": 0,
+      "foreign_sell": 2,
+      "foreign_net": -2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": -3
+    },
+    "6722": {
+      "name": "輝創",
       "foreign_buy": 1,
       "foreign_sell": 4,
       "foreign_net": -3,
@@ -5931,10 +5975,10 @@
       "dealer_net": 0,
       "total_net": -3
     },
-    "2748": {
-      "name": "雲品",
-      "foreign_buy": 2,
-      "foreign_sell": 5,
+    "6887": {
+      "name": "寶綠特-KY",
+      "foreign_buy": 0,
+      "foreign_sell": 3,
       "foreign_net": -3,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5942,10 +5986,10 @@
       "dealer_net": 0,
       "total_net": -3
     },
-    "3447": {
-      "name": "展達",
-      "foreign_buy": 2,
-      "foreign_sell": 5,
+    "8367": {
+      "name": "建新國際",
+      "foreign_buy": 0,
+      "foreign_sell": 3,
       "foreign_net": -3,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -5953,32 +5997,10 @@
       "dealer_net": 0,
       "total_net": -3
     },
-    "3530": {
-      "name": "晶相光",
-      "foreign_buy": 10,
-      "foreign_sell": 14,
-      "foreign_net": -4,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": -3
-    },
-    "2022": {
-      "name": "聚亨",
-      "foreign_buy": 2,
-      "foreign_sell": 5,
-      "foreign_net": -3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -3
-    },
-    "1614": {
-      "name": "三洋電",
-      "foreign_buy": 4,
-      "foreign_sell": 7,
+    "8940": {
+      "name": "新天地",
+      "foreign_buy": 0,
+      "foreign_sell": 3,
       "foreign_net": -3,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -6085,15 +6107,26 @@
       "dealer_net": -1,
       "total_net": -4
     },
-    "6115": {
-      "name": "鎰勝",
-      "foreign_buy": 14,
-      "foreign_sell": 22,
-      "foreign_net": -8,
+    "4771": {
+      "name": "望隼",
+      "foreign_buy": 38,
+      "foreign_sell": 43,
+      "foreign_net": -5,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 4,
+      "dealer_net": 1,
+      "total_net": -4
+    },
+    "3652": {
+      "name": "精聯",
+      "foreign_buy": 0,
+      "foreign_sell": 5,
+      "foreign_net": -5,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
       "total_net": -4
     },
     "4737": {
@@ -6107,17 +6140,6 @@
       "dealer_net": 0,
       "total_net": -4
     },
-    "4771": {
-      "name": "望隼",
-      "foreign_buy": 38,
-      "foreign_sell": 43,
-      "foreign_net": -5,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": -4
-    },
     "4439": {
       "name": "冠星-KY",
       "foreign_buy": 0,
@@ -6129,37 +6151,15 @@
       "dealer_net": 0,
       "total_net": -4
     },
-    "9944": {
-      "name": "新麗",
-      "foreign_buy": 0,
-      "foreign_sell": 2,
-      "foreign_net": -2,
+    "6115": {
+      "name": "鎰勝",
+      "foreign_buy": 14,
+      "foreign_sell": 22,
+      "foreign_net": -8,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": -4
-    },
-    "6790": {
-      "name": "永豐實",
-      "foreign_buy": 7,
-      "foreign_sell": 11,
-      "foreign_net": -4,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -4
-    },
-    "6934": {
-      "name": "心誠鎂",
-      "foreign_buy": 0,
-      "foreign_sell": 4,
-      "foreign_net": -4,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
+      "dealer_net": 4,
       "total_net": -4
     },
     "6606": {
@@ -6182,17 +6182,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -1,
-      "total_net": -4
-    },
-    "3652": {
-      "name": "精聯",
-      "foreign_buy": 0,
-      "foreign_sell": 5,
-      "foreign_net": -5,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
       "total_net": -4
     },
     "1512": {
@@ -6226,6 +6215,39 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
+      "total_net": -4
+    },
+    "6790": {
+      "name": "永豐實",
+      "foreign_buy": 7,
+      "foreign_sell": 11,
+      "foreign_net": -4,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -4
+    },
+    "6934": {
+      "name": "心誠鎂",
+      "foreign_buy": 0,
+      "foreign_sell": 4,
+      "foreign_net": -4,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -4
+    },
+    "9944": {
+      "name": "新麗",
+      "foreign_buy": 0,
+      "foreign_sell": 2,
+      "foreign_net": -2,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -2,
       "total_net": -4
     },
     "4441": {
@@ -6316,15 +6338,70 @@
       "dealer_net": 0,
       "total_net": -5
     },
-    "6472": {
-      "name": "保瑞",
-      "foreign_buy": 495,
-      "foreign_sell": 513,
-      "foreign_net": -18,
+    "3168": {
+      "name": "眾福科",
+      "foreign_buy": 1,
+      "foreign_sell": 6,
+      "foreign_net": -5,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": 12,
+      "dealer_net": 0,
+      "total_net": -5
+    },
+    "2911": {
+      "name": "麗嬰房",
+      "foreign_buy": 5,
+      "foreign_sell": 10,
+      "foreign_net": -5,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -5
+    },
+    "4949": {
+      "name": "有成精密",
+      "foreign_buy": 96,
+      "foreign_sell": 99,
+      "foreign_net": -3,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -2,
+      "total_net": -5
+    },
+    "1414": {
+      "name": "東和",
+      "foreign_buy": 4,
+      "foreign_sell": 8,
+      "foreign_net": -4,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": -5
+    },
+    "2114": {
+      "name": "鑫永銓",
+      "foreign_buy": 4,
+      "foreign_sell": 9,
+      "foreign_net": -5,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -5
+    },
+    "2722": {
+      "name": "夏都",
+      "foreign_buy": 2,
+      "foreign_sell": 6,
+      "foreign_net": -4,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
       "total_net": -5
     },
     "6796": {
@@ -6358,72 +6435,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": -5
-    },
-    "4949": {
-      "name": "有成精密",
-      "foreign_buy": 96,
-      "foreign_sell": 99,
-      "foreign_net": -3,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": -5
-    },
-    "3168": {
-      "name": "眾福科",
-      "foreign_buy": 1,
-      "foreign_sell": 6,
-      "foreign_net": -5,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -5
-    },
-    "2911": {
-      "name": "麗嬰房",
-      "foreign_buy": 5,
-      "foreign_sell": 10,
-      "foreign_net": -5,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -5
-    },
-    "2722": {
-      "name": "夏都",
-      "foreign_buy": 2,
-      "foreign_sell": 6,
-      "foreign_net": -4,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -5
-    },
-    "2114": {
-      "name": "鑫永銓",
-      "foreign_buy": 4,
-      "foreign_sell": 9,
-      "foreign_net": -5,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -5
-    },
-    "1414": {
-      "name": "東和",
-      "foreign_buy": 4,
-      "foreign_sell": 8,
-      "foreign_net": -4,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
       "total_net": -5
     },
     "8114": {
@@ -6481,17 +6492,6 @@
       "dealer_net": -82,
       "total_net": -6
     },
-    "7835": {
-      "name": "永悅健康-創",
-      "foreign_buy": 0,
-      "foreign_sell": 5,
-      "foreign_net": -5,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -6
-    },
     "9946": {
       "name": "三發地產",
       "foreign_buy": 3,
@@ -6501,6 +6501,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 1,
+      "total_net": -6
+    },
+    "3043": {
+      "name": "科風",
+      "foreign_buy": 5,
+      "foreign_sell": 5,
+      "foreign_net": 0,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -6,
       "total_net": -6
     },
     "6582": {
@@ -6525,54 +6536,10 @@
       "dealer_net": -1,
       "total_net": -6
     },
-    "1452": {
-      "name": "宏益",
-      "foreign_buy": 3,
-      "foreign_sell": 9,
-      "foreign_net": -6,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -6
-    },
-    "1531": {
-      "name": "高林股",
-      "foreign_buy": 5,
-      "foreign_sell": 9,
-      "foreign_net": -4,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": -6
-    },
-    "2250": {
-      "name": "IKKA-KY",
-      "foreign_buy": 15,
-      "foreign_sell": 15,
-      "foreign_net": 0,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -6,
-      "total_net": -6
-    },
-    "1533": {
-      "name": "車王電",
-      "foreign_buy": 14,
-      "foreign_sell": 20,
-      "foreign_net": -6,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -6
-    },
-    "1539": {
-      "name": "巨庭",
-      "foreign_buy": 1,
-      "foreign_sell": 7,
+    "2423": {
+      "name": "固緯",
+      "foreign_buy": 12,
+      "foreign_sell": 18,
       "foreign_net": -6,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -6591,17 +6558,6 @@
       "dealer_net": 2,
       "total_net": -6
     },
-    "2423": {
-      "name": "固緯",
-      "foreign_buy": 12,
-      "foreign_sell": 18,
-      "foreign_net": -6,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -6
-    },
     "2509": {
       "name": "全坤建",
       "foreign_buy": 6,
@@ -6613,15 +6569,70 @@
       "dealer_net": 0,
       "total_net": -6
     },
-    "3043": {
-      "name": "科風",
-      "foreign_buy": 5,
-      "foreign_sell": 5,
+    "2250": {
+      "name": "IKKA-KY",
+      "foreign_buy": 15,
+      "foreign_sell": 15,
       "foreign_net": 0,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -6,
+      "total_net": -6
+    },
+    "1452": {
+      "name": "宏益",
+      "foreign_buy": 3,
+      "foreign_sell": 9,
+      "foreign_net": -6,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -6
+    },
+    "1533": {
+      "name": "車王電",
+      "foreign_buy": 14,
+      "foreign_sell": 20,
+      "foreign_net": -6,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -6
+    },
+    "1531": {
+      "name": "高林股",
+      "foreign_buy": 5,
+      "foreign_sell": 9,
+      "foreign_net": -4,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -2,
+      "total_net": -6
+    },
+    "1539": {
+      "name": "巨庭",
+      "foreign_buy": 1,
+      "foreign_sell": 7,
+      "foreign_net": -6,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -6
+    },
+    "7835": {
+      "name": "永悅健康-創",
+      "foreign_buy": 0,
+      "foreign_sell": 5,
+      "foreign_net": -5,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
       "total_net": -6
     },
     "8462": {
@@ -6745,10 +6756,21 @@
       "dealer_net": 0,
       "total_net": -7
     },
-    "3308": {
-      "name": "聯德",
-      "foreign_buy": 0,
-      "foreign_sell": 8,
+    "1776": {
+      "name": "展宇",
+      "foreign_buy": 5,
+      "foreign_sell": 12,
+      "foreign_net": -7,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -7
+    },
+    "4994": {
+      "name": "傳奇",
+      "foreign_buy": 4,
+      "foreign_sell": 12,
       "foreign_net": -8,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -6767,10 +6789,21 @@
       "dealer_net": 0,
       "total_net": -7
     },
-    "1776": {
-      "name": "展宇",
-      "foreign_buy": 5,
-      "foreign_sell": 12,
+    "3308": {
+      "name": "聯德",
+      "foreign_buy": 0,
+      "foreign_sell": 8,
+      "foreign_net": -8,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": -7
+    },
+    "6281": {
+      "name": "全國電",
+      "foreign_buy": 2,
+      "foreign_sell": 9,
       "foreign_net": -7,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -6793,28 +6826,6 @@
       "name": "永鴻生技",
       "foreign_buy": 0,
       "foreign_sell": 7,
-      "foreign_net": -7,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -7
-    },
-    "4994": {
-      "name": "傳奇",
-      "foreign_buy": 4,
-      "foreign_sell": 12,
-      "foreign_net": -8,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": -7
-    },
-    "6281": {
-      "name": "全國電",
-      "foreign_buy": 2,
-      "foreign_sell": 9,
       "foreign_net": -7,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -6855,6 +6866,17 @@
       "dealer_net": 2,
       "total_net": -8
     },
+    "1220": {
+      "name": "台榮",
+      "foreign_buy": 0,
+      "foreign_sell": 8,
+      "foreign_net": -8,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -8
+    },
     "6534": {
       "name": "正瀚-創",
       "foreign_buy": 3,
@@ -6870,6 +6892,17 @@
       "name": "華安",
       "foreign_buy": 4,
       "foreign_sell": 12,
+      "foreign_net": -8,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -8
+    },
+    "3266": {
+      "name": "昇陽",
+      "foreign_buy": 0,
+      "foreign_sell": 8,
       "foreign_net": -8,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -6910,10 +6943,10 @@
       "dealer_net": 0,
       "total_net": -8
     },
-    "2109": {
-      "name": "華豐",
-      "foreign_buy": 0,
-      "foreign_sell": 8,
+    "1906": {
+      "name": "寶隆",
+      "foreign_buy": 3,
+      "foreign_sell": 11,
       "foreign_net": -8,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -6921,10 +6954,10 @@
       "dealer_net": 0,
       "total_net": -8
     },
-    "1906": {
-      "name": "寶隆",
-      "foreign_buy": 3,
-      "foreign_sell": 11,
+    "2109": {
+      "name": "華豐",
+      "foreign_buy": 0,
+      "foreign_sell": 8,
       "foreign_net": -8,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -6943,32 +6976,10 @@
       "dealer_net": -1,
       "total_net": -8
     },
-    "3266": {
-      "name": "昇陽",
-      "foreign_buy": 0,
-      "foreign_sell": 8,
-      "foreign_net": -8,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -8
-    },
     "1466": {
       "name": "聚隆",
       "foreign_buy": 17,
       "foreign_sell": 25,
-      "foreign_net": -8,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -8
-    },
-    "1220": {
-      "name": "台榮",
-      "foreign_buy": 0,
-      "foreign_sell": 8,
       "foreign_net": -8,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -7009,26 +7020,15 @@
       "dealer_net": -4,
       "total_net": -9
     },
-    "6585": {
-      "name": "鼎基",
-      "foreign_buy": 15,
-      "foreign_sell": 24,
+    "4414": {
+      "name": "如興",
+      "foreign_buy": 7,
+      "foreign_sell": 16,
       "foreign_net": -9,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": -9
-    },
-    "7818": {
-      "name": "溢泰實業",
-      "foreign_buy": 0,
-      "foreign_sell": 8,
-      "foreign_net": -8,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
       "total_net": -9
     },
     "3164": {
@@ -7042,10 +7042,10 @@
       "dealer_net": 0,
       "total_net": -9
     },
-    "4414": {
-      "name": "如興",
-      "foreign_buy": 7,
-      "foreign_sell": 16,
+    "6585": {
+      "name": "鼎基",
+      "foreign_buy": 15,
+      "foreign_sell": 24,
       "foreign_net": -9,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -7062,6 +7062,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -4,
+      "total_net": -9
+    },
+    "7818": {
+      "name": "溢泰實業",
+      "foreign_buy": 0,
+      "foreign_sell": 8,
+      "foreign_net": -8,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
       "total_net": -9
     },
     "2348": {
@@ -7130,6 +7141,28 @@
       "dealer_net": -1,
       "total_net": -10
     },
+    "1432": {
+      "name": "大魯閣",
+      "foreign_buy": 1,
+      "foreign_sell": 12,
+      "foreign_net": -11,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": -10
+    },
+    "2414": {
+      "name": "精技",
+      "foreign_buy": 27,
+      "foreign_sell": 37,
+      "foreign_net": -10,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -10
+    },
     "2524": {
       "name": "京城",
       "foreign_buy": 4,
@@ -7150,28 +7183,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": -10
-    },
-    "2414": {
-      "name": "精技",
-      "foreign_buy": 27,
-      "foreign_sell": 37,
-      "foreign_net": -10,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -10
-    },
-    "1432": {
-      "name": "大魯閣",
-      "foreign_buy": 1,
-      "foreign_sell": 12,
-      "foreign_net": -11,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
       "total_net": -10
     },
     "1419": {
@@ -7273,43 +7284,10 @@
       "dealer_net": 1,
       "total_net": -12
     },
-    "1702": {
-      "name": "南僑",
-      "foreign_buy": 80,
-      "foreign_sell": 26,
-      "foreign_net": 54,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -66,
-      "total_net": -12
-    },
-    "2702": {
-      "name": "華園",
+    "9926": {
+      "name": "新海",
       "foreign_buy": 0,
-      "foreign_sell": 11,
-      "foreign_net": -11,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -12
-    },
-    "1337": {
-      "name": "再生-KY",
-      "foreign_buy": 50,
-      "foreign_sell": 62,
-      "foreign_net": -12,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -12
-    },
-    "1451": {
-      "name": "年興",
-      "foreign_buy": 2,
-      "foreign_sell": 14,
+      "foreign_sell": 12,
       "foreign_net": -12,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -7339,15 +7317,48 @@
       "dealer_net": 1,
       "total_net": -12
     },
-    "9926": {
-      "name": "新海",
-      "foreign_buy": 0,
-      "foreign_sell": 12,
+    "1702": {
+      "name": "南僑",
+      "foreign_buy": 80,
+      "foreign_sell": 26,
+      "foreign_net": 54,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -66,
+      "total_net": -12
+    },
+    "1337": {
+      "name": "再生-KY",
+      "foreign_buy": 50,
+      "foreign_sell": 62,
       "foreign_net": -12,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
+      "total_net": -12
+    },
+    "1451": {
+      "name": "年興",
+      "foreign_buy": 2,
+      "foreign_sell": 14,
+      "foreign_net": -12,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -12
+    },
+    "2702": {
+      "name": "華園",
+      "foreign_buy": 0,
+      "foreign_sell": 11,
+      "foreign_net": -11,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
       "total_net": -12
     },
     "4935": {
@@ -7416,6 +7427,17 @@
       "dealer_net": 6,
       "total_net": -13
     },
+    "4582": {
+      "name": "聚恆-創",
+      "foreign_buy": 7,
+      "foreign_sell": 19,
+      "foreign_net": -12,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": -13
+    },
     "3588": {
       "name": "通嘉",
       "foreign_buy": 20,
@@ -7436,17 +7458,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": -13
-    },
-    "4582": {
-      "name": "聚恆-創",
-      "foreign_buy": 7,
-      "foreign_sell": 19,
-      "foreign_net": -12,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
       "total_net": -13
     },
     "6908": {
@@ -7548,17 +7559,6 @@
       "dealer_net": 0,
       "total_net": -14
     },
-    "6838": {
-      "name": "台新藥",
-      "foreign_buy": 4,
-      "foreign_sell": 19,
-      "foreign_net": -15,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": -14
-    },
     "2536": {
       "name": "宏普",
       "foreign_buy": 27,
@@ -7568,6 +7568,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 35,
+      "total_net": -14
+    },
+    "6838": {
+      "name": "台新藥",
+      "foreign_buy": 4,
+      "foreign_sell": 19,
+      "foreign_net": -15,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 1,
       "total_net": -14
     },
     "1235": {
@@ -7625,6 +7636,17 @@
       "dealer_net": -1,
       "total_net": -15
     },
+    "1457": {
+      "name": "宜進",
+      "foreign_buy": 1,
+      "foreign_sell": 19,
+      "foreign_net": -18,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 3,
+      "total_net": -15
+    },
     "2440": {
       "name": "太空梭",
       "foreign_buy": 4,
@@ -7640,39 +7662,6 @@
       "name": "萬企",
       "foreign_buy": 5,
       "foreign_sell": 20,
-      "foreign_net": -15,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -15
-    },
-    "3011": {
-      "name": "今皓",
-      "foreign_buy": 21,
-      "foreign_sell": 26,
-      "foreign_net": -5,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -10,
-      "total_net": -15
-    },
-    "1457": {
-      "name": "宜進",
-      "foreign_buy": 1,
-      "foreign_sell": 19,
-      "foreign_net": -18,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 3,
-      "total_net": -15
-    },
-    "5525": {
-      "name": "順天",
-      "foreign_buy": 2,
-      "foreign_sell": 17,
       "foreign_net": -15,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -7700,6 +7689,28 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
+      "total_net": -15
+    },
+    "5525": {
+      "name": "順天",
+      "foreign_buy": 2,
+      "foreign_sell": 17,
+      "foreign_net": -15,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -15
+    },
+    "3011": {
+      "name": "今皓",
+      "foreign_buy": 21,
+      "foreign_sell": 26,
+      "foreign_net": -5,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -10,
       "total_net": -15
     },
     "7740": {
@@ -7735,10 +7746,10 @@
       "dealer_net": -2,
       "total_net": -16
     },
-    "8443": {
-      "name": "阿瘦",
-      "foreign_buy": 0,
-      "foreign_sell": 16,
+    "1109": {
+      "name": "信大",
+      "foreign_buy": 4,
+      "foreign_sell": 20,
       "foreign_net": -16,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -7746,10 +7757,10 @@
       "dealer_net": 0,
       "total_net": -16
     },
-    "1109": {
-      "name": "信大",
-      "foreign_buy": 4,
-      "foreign_sell": 20,
+    "8443": {
+      "name": "阿瘦",
+      "foreign_buy": 0,
+      "foreign_sell": 16,
       "foreign_net": -16,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -7889,6 +7900,17 @@
       "dealer_net": -4,
       "total_net": -18
     },
+    "2704": {
+      "name": "國賓",
+      "foreign_buy": 84,
+      "foreign_sell": 102,
+      "foreign_net": -18,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -18
+    },
     "1903": {
       "name": "士紙",
       "foreign_buy": 19,
@@ -7909,17 +7931,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 2,
-      "total_net": -18
-    },
-    "2704": {
-      "name": "國賓",
-      "foreign_buy": 84,
-      "foreign_sell": 102,
-      "foreign_net": -18,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
       "total_net": -18
     },
     "3015": {
@@ -7988,6 +7999,17 @@
       "dealer_net": 0,
       "total_net": -20
     },
+    "5907": {
+      "name": "大洋-KY",
+      "foreign_buy": 258,
+      "foreign_sell": 277,
+      "foreign_net": -19,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": -20
+    },
     "1725": {
       "name": "元禎",
       "foreign_buy": 11,
@@ -7997,17 +8019,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -2,
-      "total_net": -20
-    },
-    "9937": {
-      "name": "全國",
-      "foreign_buy": 10,
-      "foreign_sell": 30,
-      "foreign_net": -20,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
       "total_net": -20
     },
     "7812": {
@@ -8021,15 +8032,15 @@
       "dealer_net": -6,
       "total_net": -20
     },
-    "5907": {
-      "name": "大洋-KY",
-      "foreign_buy": 258,
-      "foreign_sell": 277,
-      "foreign_net": -19,
+    "9937": {
+      "name": "全國",
+      "foreign_buy": 10,
+      "foreign_sell": 30,
+      "foreign_net": -20,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": -1,
+      "dealer_net": 0,
       "total_net": -20
     },
     "2404": {
@@ -8131,28 +8142,6 @@
       "dealer_net": 0,
       "total_net": -22
     },
-    "9902": {
-      "name": "台火",
-      "foreign_buy": 0,
-      "foreign_sell": 21,
-      "foreign_net": -21,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -22
-    },
-    "6742": {
-      "name": "澤米",
-      "foreign_buy": 94,
-      "foreign_sell": 116,
-      "foreign_net": -22,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -22
-    },
     "2642": {
       "name": "宅配通",
       "foreign_buy": 1,
@@ -8162,6 +8151,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 2,
+      "total_net": -22
+    },
+    "2038": {
+      "name": "海光",
+      "foreign_buy": 31,
+      "foreign_sell": 50,
+      "foreign_net": -19,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -3,
       "total_net": -22
     },
     "1737": {
@@ -8175,15 +8175,26 @@
       "dealer_net": 3,
       "total_net": -22
     },
-    "2038": {
-      "name": "海光",
-      "foreign_buy": 31,
-      "foreign_sell": 50,
-      "foreign_net": -19,
+    "6742": {
+      "name": "澤米",
+      "foreign_buy": 94,
+      "foreign_sell": 116,
+      "foreign_net": -22,
       "trust_buy": 0,
       "trust_sell": 0,
       "trust_net": 0,
-      "dealer_net": -3,
+      "dealer_net": 0,
+      "total_net": -22
+    },
+    "9902": {
+      "name": "台火",
+      "foreign_buy": 0,
+      "foreign_sell": 21,
+      "foreign_net": -21,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
       "total_net": -22
     },
     "1720": {
@@ -8296,17 +8307,6 @@
       "dealer_net": -3,
       "total_net": -25
     },
-    "4106": {
-      "name": "雃博",
-      "foreign_buy": 13,
-      "foreign_sell": 38,
-      "foreign_net": -25,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": -25
-    },
     "1806": {
       "name": "冠軍",
       "foreign_buy": 7,
@@ -8322,6 +8322,17 @@
       "name": "燁興",
       "foreign_buy": 17,
       "foreign_sell": 42,
+      "foreign_net": -25,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": -25
+    },
+    "4106": {
+      "name": "雃博",
+      "foreign_buy": 13,
+      "foreign_sell": 38,
       "foreign_net": -25,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -8472,17 +8483,6 @@
       "dealer_net": -91,
       "total_net": -29
     },
-    "1459": {
-      "name": "聯發",
-      "foreign_buy": 0,
-      "foreign_sell": 28,
-      "foreign_net": -28,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": -29
-    },
     "2608": {
       "name": "嘉里大榮",
       "foreign_buy": 10,
@@ -8492,6 +8492,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 0,
+      "total_net": -29
+    },
+    "1459": {
+      "name": "聯發",
+      "foreign_buy": 0,
+      "foreign_sell": 28,
+      "foreign_net": -28,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -1,
       "total_net": -29
     },
     "6756": {
@@ -8879,17 +8890,6 @@
       "dealer_net": -201,
       "total_net": -42
     },
-    "1219": {
-      "name": "福壽",
-      "foreign_buy": 8,
-      "foreign_sell": 48,
-      "foreign_net": -40,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": -42
-    },
     "8411": {
       "name": "福貞-KY",
       "foreign_buy": 7,
@@ -8899,6 +8899,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -28,
+      "total_net": -42
+    },
+    "1219": {
+      "name": "福壽",
+      "foreign_buy": 8,
+      "foreign_sell": 48,
+      "foreign_net": -40,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -2,
       "total_net": -42
     },
     "3591": {
@@ -9020,17 +9031,6 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 9,
-      "total_net": -46
-    },
-    "3017": {
-      "name": "奇鋐",
-      "foreign_buy": 1665,
-      "foreign_sell": 1198,
-      "foreign_net": 466,
-      "trust_buy": 57,
-      "trust_sell": 613,
-      "trust_net": -556,
-      "dealer_net": 44,
       "total_net": -46
     },
     "2338": {
@@ -9187,17 +9187,6 @@
       "dealer_net": 0,
       "total_net": -51
     },
-    "1108": {
-      "name": "幸福",
-      "foreign_buy": 105,
-      "foreign_sell": 154,
-      "foreign_net": -49,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": -51
-    },
     "5522": {
       "name": "遠雄",
       "foreign_buy": 157,
@@ -9207,6 +9196,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 25,
+      "total_net": -51
+    },
+    "1108": {
+      "name": "幸福",
+      "foreign_buy": 105,
+      "foreign_sell": 154,
+      "foreign_net": -49,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": -2,
       "total_net": -51
     },
     "4739": {
@@ -9517,17 +9517,6 @@
       "dealer_net": 2,
       "total_net": -64
     },
-    "1722": {
-      "name": "台肥",
-      "foreign_buy": 457,
-      "foreign_sell": 535,
-      "foreign_net": -78,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": 13,
-      "total_net": -65
-    },
     "8404": {
       "name": "百和興業-KY",
       "foreign_buy": 55,
@@ -9537,6 +9526,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": 12,
+      "total_net": -65
+    },
+    "1722": {
+      "name": "台肥",
+      "foreign_buy": 457,
+      "foreign_sell": 535,
+      "foreign_net": -78,
+      "trust_buy": 0,
+      "trust_sell": 0,
+      "trust_net": 0,
+      "dealer_net": 13,
       "total_net": -65
     },
     "7721": {
@@ -9625,6 +9625,17 @@
       "trust_sell": 0,
       "trust_net": 0,
       "dealer_net": -9,
+      "total_net": -70
+    },
+    "2379": {
+      "name": "瑞昱",
+      "foreign_buy": 4101,
+      "foreign_sell": 1492,
+      "foreign_net": 2608,
+      "trust_buy": 442,
+      "trust_sell": 3268,
+      "trust_net": -2826,
+      "dealer_net": 147,
       "total_net": -70
     },
     "4426": {
@@ -9857,6 +9868,17 @@
       "trust_net": 0,
       "dealer_net": 0,
       "total_net": -85
+    },
+    "6526": {
+      "name": "達發",
+      "foreign_buy": 334,
+      "foreign_sell": 576,
+      "foreign_net": -242,
+      "trust_buy": 175,
+      "trust_sell": 0,
+      "trust_net": 175,
+      "dealer_net": -19,
+      "total_net": -86
     },
     "00972": {
       "name": "野村日本動能高息",
@@ -10617,6 +10639,17 @@
       "dealer_net": 4,
       "total_net": -169
     },
+    "3017": {
+      "name": "奇鋐",
+      "foreign_buy": 1680,
+      "foreign_sell": 1213,
+      "foreign_net": 466,
+      "trust_buy": 57,
+      "trust_sell": 737,
+      "trust_net": -680,
+      "dealer_net": 44,
+      "total_net": -170
+    },
     "6598": {
       "name": "ABC-KY",
       "foreign_buy": 5,
@@ -10960,8 +10993,8 @@
     },
     "6269": {
       "name": "台郡",
-      "foreign_buy": 1456,
-      "foreign_sell": 1798,
+      "foreign_buy": 2434,
+      "foreign_sell": 2776,
       "foreign_net": -343,
       "trust_buy": 0,
       "trust_sell": 0,
@@ -11002,6 +11035,17 @@
       "dealer_net": -6,
       "total_net": -254
     },
+    "2395": {
+      "name": "研華",
+      "foreign_buy": 2744,
+      "foreign_sell": 3630,
+      "foreign_net": -887,
+      "trust_buy": 650,
+      "trust_sell": 37,
+      "trust_net": 613,
+      "dealer_net": 15,
+      "total_net": -258
+    },
     "00907": {
       "name": "永豐優息存股",
       "foreign_buy": 21,
@@ -11022,17 +11066,6 @@
       "trust_sell": 76,
       "trust_net": -76,
       "dealer_net": -71,
-      "total_net": -261
-    },
-    "6526": {
-      "name": "達發",
-      "foreign_buy": 334,
-      "foreign_sell": 576,
-      "foreign_net": -242,
-      "trust_buy": 0,
-      "trust_sell": 0,
-      "trust_net": 0,
-      "dealer_net": -19,
       "total_net": -261
     },
     "1710": {
@@ -11122,17 +11155,6 @@
       "trust_net": 0,
       "dealer_net": -4,
       "total_net": -273
-    },
-    "2395": {
-      "name": "研華",
-      "foreign_buy": 2525,
-      "foreign_sell": 3411,
-      "foreign_net": -887,
-      "trust_buy": 633,
-      "trust_sell": 37,
-      "trust_net": 596,
-      "dealer_net": 15,
-      "total_net": -275
     },
     "6477": {
       "name": "安集",
@@ -11232,17 +11254,6 @@
       "trust_net": -3,
       "dealer_net": -197,
       "total_net": -304
-    },
-    "3653": {
-      "name": "健策",
-      "foreign_buy": 476,
-      "foreign_sell": 894,
-      "foreign_net": -418,
-      "trust_buy": 95,
-      "trust_sell": 0,
-      "trust_net": 95,
-      "dealer_net": 17,
-      "total_net": -306
     },
     "2834": {
       "name": "臺企銀",
@@ -11422,8 +11433,8 @@
     },
     "2345": {
       "name": "智邦",
-      "foreign_buy": 1714,
-      "foreign_sell": 2198,
+      "foreign_buy": 1764,
+      "foreign_sell": 2248,
       "foreign_net": -485,
       "trust_buy": 38,
       "trust_sell": 71,
@@ -11552,17 +11563,6 @@
       "dealer_net": -408,
       "total_net": -417
     },
-    "2379": {
-      "name": "瑞昱",
-      "foreign_buy": 4101,
-      "foreign_sell": 1492,
-      "foreign_net": 2608,
-      "trust_buy": 93,
-      "trust_sell": 3268,
-      "trust_net": -3175,
-      "dealer_net": 147,
-      "total_net": -419
-    },
     "9945": {
       "name": "潤泰新",
       "foreign_buy": 1701,
@@ -11620,14 +11620,14 @@
     },
     "2454": {
       "name": "聯發科",
-      "foreign_buy": 2953,
-      "foreign_sell": 2958,
+      "foreign_buy": 3400,
+      "foreign_sell": 3405,
       "foreign_net": -6,
-      "trust_buy": 140,
+      "trust_buy": 141,
       "trust_sell": 845,
       "trust_net": -705,
       "dealer_net": 268,
-      "total_net": -442
+      "total_net": -441
     },
     "8213": {
       "name": "志超",
@@ -11739,6 +11739,17 @@
       "dealer_net": 26,
       "total_net": -495
     },
+    "2308": {
+      "name": "台達電",
+      "foreign_buy": 8468,
+      "foreign_sell": 7139,
+      "foreign_net": 1328,
+      "trust_buy": 55,
+      "trust_sell": 1644,
+      "trust_net": -1589,
+      "dealer_net": -238,
+      "total_net": -497
+    },
     "9958": {
       "name": "世紀鋼",
       "foreign_buy": 336,
@@ -11749,17 +11760,6 @@
       "trust_net": 0,
       "dealer_net": -5,
       "total_net": -506
-    },
-    "2308": {
-      "name": "台達電",
-      "foreign_buy": 8468,
-      "foreign_sell": 7139,
-      "foreign_net": 1328,
-      "trust_buy": 45,
-      "trust_sell": 1644,
-      "trust_net": -1599,
-      "dealer_net": -238,
-      "total_net": -508
     },
     "8150": {
       "name": "南茂",
@@ -11807,8 +11807,8 @@
     },
     "2885": {
       "name": "元大金",
-      "foreign_buy": 14815,
-      "foreign_sell": 16703,
+      "foreign_buy": 15306,
+      "foreign_sell": 17194,
       "foreign_net": -1889,
       "trust_buy": 113,
       "trust_sell": 511,
@@ -12214,8 +12214,8 @@
     },
     "6505": {
       "name": "台塑化",
-      "foreign_buy": 14508,
-      "foreign_sell": 5072,
+      "foreign_buy": 15508,
+      "foreign_sell": 6072,
       "foreign_net": 9436,
       "trust_buy": 29,
       "trust_sell": 10727,
@@ -12514,11 +12514,11 @@
       "foreign_buy": 17200,
       "foreign_sell": 22306,
       "foreign_net": -5107,
-      "trust_buy": 2601,
+      "trust_buy": 2618,
       "trust_sell": 1290,
-      "trust_net": 1311,
+      "trust_net": 1328,
       "dealer_net": 719,
-      "total_net": -3076
+      "total_net": -3059
     },
     "00922": {
       "name": "國泰台灣領袖50",
@@ -12641,17 +12641,6 @@
       "dealer_net": -4479,
       "total_net": -4318
     },
-    "2891": {
-      "name": "中信金",
-      "foreign_buy": 32268,
-      "foreign_sell": 28376,
-      "foreign_net": 3892,
-      "trust_buy": 471,
-      "trust_sell": 13890,
-      "trust_net": -13419,
-      "dealer_net": 4553,
-      "total_net": -4973
-    },
     "2337": {
       "name": "旺宏",
       "foreign_buy": 14065,
@@ -12665,8 +12654,8 @@
     },
     "1101": {
       "name": "台泥",
-      "foreign_buy": 12265,
-      "foreign_sell": 11343,
+      "foreign_buy": 13265,
+      "foreign_sell": 12343,
       "foreign_net": 922,
       "trust_buy": 0,
       "trust_sell": 7259,
@@ -12684,6 +12673,17 @@
       "trust_net": -8115,
       "dealer_net": -154,
       "total_net": -5222
+    },
+    "2891": {
+      "name": "中信金",
+      "foreign_buy": 33501,
+      "foreign_sell": 29609,
+      "foreign_net": 3892,
+      "trust_buy": 471,
+      "trust_sell": 14247,
+      "trust_net": -13776,
+      "dealer_net": 4553,
+      "total_net": -5330
     },
     "2801": {
       "name": "彰銀",
@@ -12740,27 +12740,27 @@
       "dealer_net": -190,
       "total_net": -7482
     },
+    "2330": {
+      "name": "台積電",
+      "foreign_buy": 15367,
+      "foreign_sell": 24869,
+      "foreign_net": -9502,
+      "trust_buy": 224,
+      "trust_sell": 1335,
+      "trust_net": -1111,
+      "dealer_net": 1754,
+      "total_net": -8859
+    },
     "2303": {
       "name": "聯電",
       "foreign_buy": 29203,
       "foreign_sell": 33445,
       "foreign_net": -4243,
       "trust_buy": 114,
-      "trust_sell": 3652,
-      "trust_net": -3538,
+      "trust_sell": 3997,
+      "trust_net": -3883,
       "dealer_net": -745,
-      "total_net": -8525
-    },
-    "2330": {
-      "name": "台積電",
-      "foreign_buy": 14309,
-      "foreign_sell": 23811,
-      "foreign_net": -9502,
-      "trust_buy": 190,
-      "trust_sell": 1335,
-      "trust_net": -1145,
-      "dealer_net": 1754,
-      "total_net": -8892
+      "total_net": -8870
     },
     "2618": {
       "name": "長榮航",
